@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Plume Image Editor — Free Editing for Life</title>
+  <desc id="desc">A branded preview card for Plume, the free private browser image editor.</desc>
+  <rect width="1200" height="630" fill="#FAF9F6"/>
+  <circle cx="1135" cy="70" r="170" fill="#F2B84B" opacity=".24"/>
+  <circle cx="74" cy="604" r="190" fill="#7FB7FF" opacity=".22"/>
+
+  <g transform="translate(72 58) scale(.78)">
+    <path d="M10 10h14M10 10v14M54 54H40M54 54V40" stroke="#1B1B2F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M48 16C28 18 18 30 16 48c18-2 30-12 32-32Z" fill="#FF6B57"/>
+    <path d="M46 18 15 50" stroke="#1B1B2F" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="132" y="97" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="750" fill="#1B1B2F">Plume Image Editor</text>
+
+  <text x="72" y="210" font-family="Segoe UI,Arial,sans-serif" font-size="70" font-weight="800" letter-spacing="-2.5" fill="#1B1B2F">Free Editing</text>
+  <text x="72" y="286" font-family="Segoe UI,Arial,sans-serif" font-size="70" font-weight="800" letter-spacing="-2.5" fill="#1B1B2F">for Life</text>
+  <text x="76" y="340" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="450" fill="#4E5062">A fast, lightweight image editor</text>
+  <text x="76" y="375" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="450" fill="#4E5062">that runs privately in your browser.</text>
+
+  <g transform="translate(72 447)">
+    <rect width="126" height="48" rx="24" fill="#FF6B57"/>
+    <text x="63" y="31" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1B1B2F">100% free</text>
+    <rect x="140" width="142" height="48" rx="24" fill="#FFFFFF" stroke="#1B1B2F" stroke-width="2"/>
+    <text x="211" y="31" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1B1B2F">No account</text>
+    <rect x="296" width="170" height="48" rx="24" fill="#FFFFFF" stroke="#1B1B2F" stroke-width="2"/>
+    <text x="381" y="31" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#1B1B2F">Files stay local</text>
+  </g>
+  <text x="76" y="562" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#1B1B2F">plume.build</text>
+
+  <g transform="translate(620 138)">
+    <rect x="12" y="14" width="500" height="358" rx="24" fill="#7FB7FF"/>
+    <rect width="500" height="358" rx="24" fill="#FFFFFF" stroke="#1B1B2F" stroke-width="4"/>
+    <path d="M0 64h500" stroke="#1B1B2F" stroke-width="4"/>
+    <circle cx="30" cy="32" r="8" fill="#FF6B57"/>
+    <circle cx="56" cy="32" r="8" fill="#F2B84B"/>
+    <circle cx="82" cy="32" r="8" fill="#7FB7FF"/>
+    <rect x="18" y="82" width="48" height="252" rx="10" fill="#1B1B2F"/>
+    <circle cx="42" cy="109" r="10" fill="#FF6B57"/>
+    <path d="M31 149h22M31 179h22M31 209h22M31 239h22M31 269h22M31 299h22" stroke="#FAF9F6" stroke-width="4" stroke-linecap="round"/>
+    <clipPath id="canvasClip"><rect x="82" y="82" width="268" height="252" rx="7"/></clipPath>
+    <g clip-path="url(#canvasClip)">
+      <rect x="82" y="82" width="268" height="252" fill="#7FB7FF"/>
+      <circle cx="156" cy="148" r="38" fill="#F2B84B"/>
+      <circle cx="156" cy="328" r="125" fill="#1B1B2F"/>
+      <circle cx="330" cy="325" r="108" fill="#FF6B57"/>
+    </g>
+    <path d="M366 82v252" stroke="#1B1B2F" stroke-width="3"/>
+    <text x="386" y="110" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="750" fill="#1B1B2F">Layers</text>
+    <g font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="650" fill="#1B1B2F">
+      <rect x="384" y="128" width="98" height="42" rx="8" fill="#FAF9F6" stroke="#1B1B2F" stroke-width="2"/><text x="398" y="154">Highlights</text>
+      <rect x="384" y="181" width="98" height="42" rx="8" fill="#FAF9F6" stroke="#1B1B2F" stroke-width="2"/><text x="398" y="207">Portrait</text>
+      <rect x="384" y="234" width="98" height="42" rx="8" fill="#FAF9F6" stroke="#1B1B2F" stroke-width="2"/><text x="398" y="260">Background</text>
+    </g>
+    <rect x="384" y="294" width="98" height="24" rx="12" fill="#1B1B2F"/>
+    <rect x="384" y="294" width="72" height="24" rx="12" fill="#FF6B57"/>
+  </g>
+</svg>
