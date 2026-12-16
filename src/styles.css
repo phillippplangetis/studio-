@@ -10,3 +10,4 @@ dialog.edit-dialog{width:min(430px,calc(100vw - 32px));border:1px solid #434a52;
 @media(max-width:650px){.statusbar{gap:9px}.statusbar #statusDimensions,.statusbar #statusTool{display:none}}
 
 .option input[type=number]{width:58px;background:#171a1d;color:#eee;border:1px solid #41474d;border-radius:4px;padding:3px}
+.optionsbar #toolShapeOption[hidden]{display:none}
