@@ -11,3 +11,8 @@ dialog.edit-dialog{width:min(430px,calc(100vw - 32px));border:1px solid #434a52;
 
 .option input[type=number]{width:58px;background:#171a1d;color:#eee;border:1px solid #41474d;border-radius:4px;padding:3px}
 .optionsbar #toolShapeOption[hidden]{display:none}
+.optionsbar #wandOption[hidden]{display:none}
+.levels-controls{margin:12px 0;padding:8px;min-width:0;border:1px solid #41474d;border-radius:5px}
+.levels-controls .hint{margin:0 0 8px}
+.levels-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.levels-fields input{display:block;width:100%;padding:4px;background:#171a1d;color:#eee;border:1px solid #41474d;border-radius:4px}
